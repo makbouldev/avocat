@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 90" fill="#C79A52">
-  <path d="M35 40 48 7q2-5 4 0l13 33-10-3-6-17-6 17zm5 7-5 14q-2 5 4 5v2H21v-2q6 0 8-5l5-11zm19 0 7 3 5 11q2 5 8 5v2H61v-2q6 0 4-5z"/>
-  <path d="M8 47h20q13-9 22-9t22 9h20a2 2 0 0 1 0 4H71q-14-9-21-9t-21 9H8a2 2 0 0 1 0-4z"/>
-  <path d="M14 49h2v28h-2zm70 0h2v28h-2z"/>
-  <path d="m15 52 12 24h-2L15 57 5 76H3zm70 0 12 24h-2L85 57 75 76h-2zM0 77q15 5 30 0-7 11-15 11T0 77zm70 0q15 5 30 0-7 11-15 11T70 77z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 90" role="img" aria-label="Monogramme du Cabinet Sanae">
+  <g fill="none" stroke="#C79A52" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="50" cy="45" r="40" stroke-width="2.4"/>
+    <circle cx="50" cy="45" r="33.5" stroke-width="1"/>
+    <path d="M64 31C64 24 55.5 20.5 48 20.5C39 20.5 32.5 25.5 32.5 33.5C32.5 41.5 41 44.5 50 47C59 49.5 67.5 53 67.5 61.5C67.5 70 59 74 50 74C41.5 74 33.5 70 32.5 62" stroke-width="7"/>
+  </g>
 </svg>

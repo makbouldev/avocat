@@ -1,4 +1,4 @@
-﻿# Cabinet El Amrani
+﻿# Cabinet Sanae
 
 Site vitrine en français d’un cabinet d’avocat à Casablanca. React en JavaScript, Vite, Tailwind CSS et Lucide React.
 

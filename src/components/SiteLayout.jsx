@@ -11,7 +11,7 @@ function Brand({ onClick }) {
       <img src="/monogramme.svg" alt="" width="51" height="45" />
       <span className="brand-wordmark">
         <span>Cabinet</span>
-        <strong>El Amrani</strong>
+        <strong>Sanae</strong>
         <small>Avocat à Casablanca</small>
       </span>
     </a>
@@ -110,7 +110,7 @@ export function Footer({ onPanel }) {
           <ContactDetails compact />
         </div>
         <div className="footer-bottom">
-          <p>© {new Date().getFullYear()} Cabinet El Amrani. Tous droits réservés.</p>
+          <p>© {new Date().getFullYear()} Cabinet Sanae. Tous droits réservés.</p>
           <div>
             <button type="button" onClick={() => onPanel('legal')}>Mentions légales</button>
             <button type="button" onClick={() => onPanel('privacy')}>Politique de confidentialité</button>
