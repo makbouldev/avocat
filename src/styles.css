@@ -26,7 +26,9 @@
 
 @layer base {
   html { scroll-behavior: smooth; scroll-padding-top: var(--header-height); }
-  body { @apply m-0 bg-ivory font-sans text-ink antialiased; }
+  body { @apply m-0 bg-ivory font-sans text-ink antialiased; text-rendering: optimizeLegibility; }
+  ::selection { background: var(--color-gold); color: var(--color-navy); }
+  img { max-width: 100%; }
   button { cursor: pointer; }
   :is(a, button, input, select, textarea) { -webkit-tap-highlight-color: #c79a5240; }
   :focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 3px; }
@@ -288,6 +290,7 @@
 }
 
 @media (min-width: 1051px) {
+  .site-page { scrollbar-width: thin; scrollbar-color: #c79a5277 transparent; }
   .expertise-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: clamp(.55rem, .9vw, .9rem); }
   .expertise-card { align-items: center; padding-inline: clamp(.6rem, 1.1vw, 1rem); text-align: center; }
   .expertise-title a { text-align: center; }
