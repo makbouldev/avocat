@@ -34,7 +34,8 @@ function getCanonical(value) {
   return url
 }
 
-const canonical = getCanonical(env.SITE_URL?.trim())
+const vercelProductionDomain = env.VERCEL_PROJECT_PRODUCTION_URL?.trim()
+const canonical = getCanonical(env.SITE_URL?.trim() || (vercelProductionDomain && 'https://' + vercelProductionDomain))
 
 async function renderMetadata(cabinet, page) {
   const metadata = []

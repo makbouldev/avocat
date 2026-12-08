@@ -43,7 +43,7 @@ La compilation produit un site statique dans `dist/`. L’accueil, le cabinet, l
 
 Déployer le contenu de `dist/` à la racine du domaine HTTPS officiel. Servir `robots.txt` et `sitemap.xml` directement, renvoyer un statut 404 pour les chemins inconnus et router l’API de contact vers son service. Activer la compression HTTP et la mise en cache longue des fichiers versionnés dans `/assets/`. Servir chaque chemin de navigation avec son `index.html`. Le sitemap liste les pages principales et les six fiches canoniques. Les paramètres de présélection du formulaire se rattachent à la page Contact.
 
-Sans `SITE_URL`, le build permet un aperçu local et génère `robots.txt`. La balise canonique, l’URL de partage et `sitemap.xml` sont générés dès que l’URL officielle est configurée. Les données `LegalService` incluent les coordonnées renseignées et omettent les champs inconnus.
+La balise canonique, l’URL de partage et `sitemap.xml` utilisent `SITE_URL` ou, sur Vercel, le domaine de production fourni par la plateforme. Si aucun domaine n’est disponible, le build permet un aperçu local et génère `robots.txt`. Les données `LegalService` incluent les coordonnées renseignées et omettent les champs inconnus.
 
 ## Audit local
 
