@@ -109,7 +109,7 @@ export const navigation = [
 
 export const panels = {
   fees: { title: 'Honoraires', body: 'Le premier échange permet de préciser votre besoin et le périmètre de l’intervention. Les modalités d’accompagnement et les honoraires sont abordés avec vous à cette occasion.', contact: true },
-  call: { title: 'Contacter le cabinet', body: 'Le numéro du cabinet est en attente de configuration. Consultez la rubrique Contact pour connaître les moyens de joindre le cabinet.', contact: true },
+  call: { title: 'Contacter le cabinet', body: 'Vous pouvez joindre le cabinet par téléphone au ' + (cabinet.phone || '') + ' ou utiliser le formulaire de contact pour préparer votre demande.', contact: true },
   legal: { title: 'Mentions légales', body: 'Cabinet El Amrani, Casablanca, Maroc. Les coordonnées de l’éditeur et de l’hébergeur seront complétées avant la mise en ligne.' },
   privacy: { title: 'Politique de confidentialité', body: 'Les coordonnées et le message saisis dans le formulaire servent à traiter votre demande et à vous répondre. Le formulaire les transmet au service de contact du cabinet lorsque celui-ci est configuré et que vous validez l’envoi. Pour toute question sur vos données, utilisez les coordonnées indiquées dans la rubrique Contact.' },
 }

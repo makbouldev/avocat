@@ -64,10 +64,10 @@ export default function App({ page }) {
           {(isHome || page.id === 'expertises') && (
             <ExpertiseSection isPage={!isHome} />
           )}
-          {isHome && <WhyChooseSection />}
           {(isHome || page.id === 'cabinet') && (
             <CabinetSection isPage={!isHome} onDiscover={() => setPanel(cabinetSection.panel)} />
           )}
+          {isHome && <WhyChooseSection />}
           {isHome && <ProcessSection />}
           {isHome && <CallBand />}
           {page.expertise && <ExpertiseDetail expertise={page.expertise} />}
