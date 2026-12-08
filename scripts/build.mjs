@@ -62,7 +62,7 @@ async function renderMetadata(cabinet, page) {
   const structuredData = {
     '@context': 'https://schema.org',
     '@type': 'LegalService',
-    name: 'Cabinet Sanae',
+    name: 'Maître Sanae',
     description: 'Cabinet d’avocat à Casablanca au service des particuliers et des entreprises.',
     ...(canonical && { '@id': new URL('#cabinet', canonical).href, url: canonical.href }),
     address: {

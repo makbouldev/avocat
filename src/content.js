@@ -19,8 +19,8 @@ const suppliedOffice = Object.values(import.meta.glob('/public/images/cabinet-of
 
 export const cabinetSection = {
   label: 'À propos',
-  title: 'Le Cabinet Sanae',
-  description: 'À Casablanca, le Cabinet Sanae conseille les particuliers et les entreprises et les accompagne dans leurs démarches juridiques.',
+  title: 'Maître Sanae',
+  description: 'À Casablanca, Maître Sanae conseille les particuliers et les entreprises et les accompagne dans leurs démarches juridiques.',
   image: {
     src: suppliedOffice || '/images/bureau-juridique.webp',
     alt: 'Balance de justice et ouvrages juridiques dans un bureau',
@@ -43,7 +43,7 @@ export const cabinetSection = {
 export const whyChooseSection = {
   label: 'Pourquoi le cabinet',
   title: 'Un cabinet à vos côtés, à chaque étape',
-  description: 'Le Cabinet Sanae met l’exigence et la discrétion au service de chaque dossier, pour les particuliers comme pour les entreprises.',
+  description: 'Maître Sanae met l’exigence et la discrétion au service de chaque dossier, pour les particuliers comme pour les entreprises.',
   reasons: [
     { icon: Gavel, title: 'Expertise pluridisciplinaire', body: 'Du droit des affaires au droit de la famille, une lecture juridique complète de votre situation.' },
     { icon: Clock3, title: 'Réactivité et disponibilité', body: 'Des échanges clairs et un suivi attentif, pour avancer sans incertitude sur vos démarches.' },
@@ -110,6 +110,6 @@ export const navigation = [
 export const panels = {
   fees: { title: 'Honoraires', body: 'Le premier échange permet de préciser votre besoin et le périmètre de l’intervention. Les modalités d’accompagnement et les honoraires sont abordés avec vous à cette occasion.', contact: true },
   call: { title: 'Contacter le cabinet', body: 'Vous pouvez joindre le cabinet par téléphone au ' + (cabinet.phone || '') + ' ou utiliser le formulaire de contact pour préparer votre demande.', contact: true },
-  legal: { title: 'Mentions légales', body: 'Cabinet Sanae, Casablanca, Maroc. Les coordonnées de l’éditeur et de l’hébergeur seront complétées avant la mise en ligne.' },
+  legal: { title: 'Mentions légales', body: 'Maître Sanae, avocat à Casablanca, Maroc. Les coordonnées de l’éditeur et de l’hébergeur seront complétées avant la mise en ligne.' },
   privacy: { title: 'Politique de confidentialité', body: 'Les coordonnées et le message saisis dans le formulaire servent à traiter votre demande et à vous répondre. Le formulaire les transmet au service de contact du cabinet lorsque celui-ci est configuré et que vous validez l’envoi. Pour toute question sur vos données, utilisez les coordonnées indiquées dans la rubrique Contact.' },
 }

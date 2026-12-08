@@ -10,7 +10,7 @@ function Brand({ onClick }) {
     <a className="brand" href="/" onClick={onClick}>
       <img src="/monogramme.svg" alt="" width="51" height="45" />
       <span className="brand-wordmark">
-        <span>Cabinet</span>
+        <span>Maître</span>
         <strong>Sanae</strong>
         <small>Avocat à Casablanca</small>
       </span>
@@ -110,7 +110,7 @@ export function Footer({ onPanel }) {
           <ContactDetails compact />
         </div>
         <div className="footer-bottom">
-          <p>© {new Date().getFullYear()} Cabinet Sanae. Tous droits réservés.</p>
+          <p>© {new Date().getFullYear()} Maître Sanae. Tous droits réservés.</p>
           <div>
             <button type="button" onClick={() => onPanel('legal')}>Mentions légales</button>
             <button type="button" onClick={() => onPanel('privacy')}>Politique de confidentialité</button>
