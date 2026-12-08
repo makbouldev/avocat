@@ -9,6 +9,10 @@ import { InfoDialog } from './components/Primitives'
 import { Footer, Header } from './components/SiteLayout'
 import Testimonials from './components/Testimonials'
 import TrustSection from './components/TrustSection'
+import WhyChooseSection from './components/WhyChooseSection'
+import ProcessSection from './components/ProcessSection'
+import CallBand from './components/CallBand'
+import FaqSection from './components/FaqSection'
 import { cabinetSection, panels } from './content'
 import { appointmentTopic, contactFormHref } from './pages'
 
@@ -60,11 +64,15 @@ export default function App({ page }) {
           {(isHome || page.id === 'expertises') && (
             <ExpertiseSection isPage={!isHome} />
           )}
+          {isHome && <WhyChooseSection />}
           {(isHome || page.id === 'cabinet') && (
             <CabinetSection isPage={!isHome} onDiscover={() => setPanel(cabinetSection.panel)} />
           )}
+          {isHome && <ProcessSection />}
+          {isHome && <CallBand />}
           {page.expertise && <ExpertiseDetail expertise={page.expertise} />}
           {isHome && <Testimonials />}
+          {isHome && <FaqSection />}
           {!isContact && !page.expertise && <TrustSection />}
           {(isHome || isContact) && (
             <Contact isPage={isContact} subject={subject} setSubject={setSubject} onPrivacy={() => openPanel('privacy')} />

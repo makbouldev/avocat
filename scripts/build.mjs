@@ -99,7 +99,7 @@ try {
 
   const { render, cabinet } = await import(pathToFileURL(join(ssrDir, 'entry-server.mjs')).href)
   const fontPreloads = (await readdir(join(outDir, 'assets')))
-    .filter((file) => /^(?:manrope|cormorant)-latin-wght-normal-.*\.woff2$/.test(file))
+    .filter((file) => /^(?:jost-latin-wght-normal|marcellus-latin-400-normal)-.*\.woff2$/.test(file))
     .map((file) => '<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/' + file + '">')
   const template = await readFile(join(outDir, 'index.html'), 'utf8')
   if (!template.includes('<!-- seo-head -->') || !template.includes('<div id="root"></div>')) {

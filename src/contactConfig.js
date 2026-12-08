@@ -1,5 +1,5 @@
 ﻿const env = import.meta.env
-const phone = env.VITE_CABINET_PHONE?.trim() || ''
+const phone = env.VITE_CABINET_PHONE?.trim() || '+212 771-014447'
 const email = env.VITE_CABINET_EMAIL?.trim() || ''
 const whatsapp = env.VITE_CABINET_WHATSAPP?.trim() || ''
 const endpoint = env.VITE_CABINET_CONTACT_ENDPOINT?.trim() || ''
