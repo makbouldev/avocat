@@ -12,7 +12,7 @@ function Brand({ onClick }) {
       <span className="brand-wordmark">
         <span>Maître</span>
         <strong>Sanae</strong>
-        <small>Avocat à Casablanca</small>
+        <small>Avocate à Casablanca</small>
       </span>
     </a>
   )

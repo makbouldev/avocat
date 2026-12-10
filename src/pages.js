@@ -5,8 +5,8 @@ export const pages = [
     id: 'home',
     label: 'Accueil',
     href: '/',
-    title: 'Maître Sanae | Avocat à Casablanca',
-    description: 'Maître Sanae, avocat à Casablanca. Conseil juridique et accompagnement en droit des affaires, immobilier, famille, travail et contentieux.',
+    title: 'Maître Sanae | Avocate à Casablanca',
+    description: 'Maître Sanae, avocate à Casablanca. Conseil juridique et accompagnement en droit des affaires, immobilier, famille, travail et contentieux.',
   },
   {
     id: 'cabinet',

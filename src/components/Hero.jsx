@@ -11,18 +11,18 @@ export default function Hero({ onCall }) {
       <div className="hero-visual">
         <img
           className={suppliedPortrait ? undefined : 'hero-image-wide'}
-          src={suppliedPortrait || '/images/portrait-cabinet.webp'}
+          src={suppliedPortrait || '/images/bureau-juridique.webp'}
           alt={suppliedPortrait
-            ? 'Portrait d’un avocat en costume bleu marine près d’une balance de justice'
-            : 'Portrait illustratif d’un avocat avec vue sur Casablanca depuis son bureau'}
+            ? 'Portrait de Maître Sanae, avocate à Casablanca'
+            : 'Bureau d’avocate : balance de justice et ouvrages juridiques'}
           width={suppliedPortrait ? 1024 : 1536}
-          height={suppliedPortrait ? 1024 : 339}
+          height={suppliedPortrait ? 1024 : 684}
           fetchPriority="high"
         />
       </div>
       <div className="shell hero-content">
         <div className="hero-copy">
-          <Eyebrow align="hero">Cabinet d’avocat à Casablanca</Eyebrow>
+          <Eyebrow align="hero">Cabinet d’avocate à Casablanca</Eyebrow>
           <h1 id="hero-title">
             Votre partenaire<br className="hero-line-break" /> juridique <span>de confiance</span>
           </h1>

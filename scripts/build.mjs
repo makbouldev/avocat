@@ -63,7 +63,7 @@ async function renderMetadata(cabinet, page) {
     '@context': 'https://schema.org',
     '@type': 'LegalService',
     name: 'Maître Sanae',
-    description: 'Cabinet d’avocat à Casablanca au service des particuliers et des entreprises.',
+    description: 'Cabinet d’avocate à Casablanca au service des particuliers et des entreprises.',
     ...(canonical && { '@id': new URL('#cabinet', canonical).href, url: canonical.href }),
     address: {
       '@type': 'PostalAddress',
