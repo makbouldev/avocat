@@ -26,7 +26,7 @@ Copier `.env.example` dans `.env.local`. Les variables `VITE_` sont publiques. L
 | `VITE_CABINET_WHATSAPP` | Numéro WhatsApp professionnel au format international, par exemple au format `+indicatif numéro`. |
 | `VITE_CABINET_CONTACT_ENDPOINT` | Chemin de l’API sur le même domaine, ou URL HTTPS de l’API. |
 
-Les textes généraux se modifient dans `src/content.js`. Les fiches par domaine sont dans `src/expertises.js`. Le site sélectionne les photos fournies lorsqu’elles sont présentes dans `public/images/avocat.jpg` et `public/images/cabinet-office.webp`. Pour les témoignages, renseigner `testimonials.config.js` uniquement avec des citations dont l’authenticité et l’autorisation de publication ont été confirmées.
+Les textes généraux se modifient dans `src/content.js`. Les fiches par domaine sont dans `src/expertises.js`. Le site sélectionne les photos fournies lorsqu’elles sont présentes dans `public/images/avocate.png` (ou `.jpg`/`.webp`) et `public/images/cabinet-office.webp`. Pour les témoignages, renseigner `testimonials.config.js` uniquement avec des citations dont l’authenticité et l’autorisation de publication ont été confirmées.
 
 ### Formulaire de contact
 

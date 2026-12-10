@@ -1,7 +1,7 @@
 ﻿import { ContactActions, Eyebrow } from './Primitives'
 
 const suppliedPortrait = Object.values(import.meta.glob(
-  '/public/images/avocat.jpg',
+  '/public/images/avocat{,e}.{jpg,jpeg,png,webp,avif}',
   { eager: true, query: '?url', import: 'default' },
 ))[0]
 
