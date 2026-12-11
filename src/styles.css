@@ -261,10 +261,6 @@
   .call-band-label { color: var(--gold-light); font-size: .8rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; }
   .call-band h2 { margin-top: .5rem; color: var(--color-white); }
   .call-band-description { margin-top: .6rem; max-width: 50ch; color: #d7d3cc; line-height: 1.55; }
-  .call-band-actions { display: grid; gap: .95rem; justify-items: start; }
-  .call-band-number { display: inline-flex; align-items: center; gap: .65rem; font-family: var(--font-serif); font-size: clamp(1.55rem, 2.7vw, 2.15rem); color: var(--gold-light); white-space: nowrap; }
-  .call-band-number svg { flex: none; width: 1.45rem; height: 1.45rem; }
-  .call-band-number:hover { color: #f3dcae; }
 
   /* FAQ section */
   .faq-section { padding-block: var(--section-space); background: var(--color-ivory); }
@@ -312,9 +308,10 @@
   .site-viewport { display: grid; grid-template-rows: minmax(0, 1fr) auto; height: 100vh; height: 100dvh; }
   .site-page { overflow-y: auto; scroll-behavior: smooth; scroll-padding-top: var(--header-height); overscroll-behavior-y: contain; min-width: 0; }
   .mobile-contact-bar { display: block; padding-block: .45rem max(.45rem, env(safe-area-inset-bottom)); border-top: 1px solid #c79a5269; background: var(--color-navy); color: var(--color-white); }
-  .mobile-contact-inner { display: grid; grid-template-columns: minmax(0, .75fr) minmax(0, 1.25fr); gap: .6rem; max-width: 34rem; }
+  .mobile-contact-inner { display: grid; grid-template-columns: minmax(7rem, .8fr) minmax(0, 1.2fr); gap: .6rem; max-width: 34rem; }
   .mobile-contact-inner .action { padding-inline: .55rem; }
   .mobile-contact-inner .action-outline { border-color: var(--color-gold); }
+  .mobile-contact-inner .mobile-phone-action { gap: .35rem; padding-inline: .35rem; overflow-wrap: anywhere; }
   .desktop-whatsapp { display: none; }
 }
 
@@ -387,7 +384,6 @@
 
 @media (max-width: 359px) {
   .expertise-grid { grid-template-columns: 1fr; }
-  .mobile-contact-inner { grid-template-columns: minmax(0, .65fr) minmax(0, 1.35fr); }
   .mobile-contact-inner .action { font-size: .825rem; }
 
 }

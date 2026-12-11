@@ -22,7 +22,7 @@ export function ContactActions({ onCall }) {
     <div className="contact-actions">
       <AppointmentAction />
       <Action href={cabinet.phoneLink || undefined} onClick={cabinet.phoneLink ? undefined : onCall}>
-        <Phone aria-hidden="true" />Appeler maintenant
+        <Phone aria-hidden="true" />{cabinet.phoneLink ? 'Appeler le ' + cabinet.phone : 'Appeler maintenant'}
       </Action>
     </div>
   )

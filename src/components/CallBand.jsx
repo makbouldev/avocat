@@ -13,17 +13,13 @@ export default function CallBand() {
           <h2 id="call-band-title">{title}</h2>
           <p className="call-band-description">{description}</p>
         </div>
-        <div className="call-band-actions">
-          {phoneLink && (
-            <a className="call-band-number" href={phoneLink}>
-              <Phone aria-hidden="true" strokeWidth={1.6} />
-              <span>{phone}</span>
-            </a>
-          )}
-          <Action variant="gold" href={phoneLink || undefined}>
-            <Phone aria-hidden="true" />{callLabel}
-          </Action>
-        </div>
+        {phoneLink && (
+          <div className="call-band-actions">
+            <Action variant="gold" href={phoneLink}>
+              <Phone aria-hidden="true" />{callLabel} · {phone}
+            </Action>
+          </div>
+        )}
       </div>
     </section>
   )

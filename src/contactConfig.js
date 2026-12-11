@@ -1,7 +1,7 @@
 ﻿const env = import.meta.env
-const phone = env.VITE_CABINET_PHONE?.trim() || '+212 771-014447'
+const phone = env.VITE_CABINET_PHONE?.trim() || '0725572550'
 const email = env.VITE_CABINET_EMAIL?.trim() || 'fatimazahra20033@gmail.com'
-const whatsapp = env.VITE_CABINET_WHATSAPP?.trim() || '+212 771-014447'
+const whatsapp = env.VITE_CABINET_WHATSAPP?.trim() || '+212725572550'
 const endpoint = env.VITE_CABINET_CONTACT_ENDPOINT?.trim() || ''
 const phoneNumber = phone.replace(/[\s().-]/g, '')
 const whatsappNumber = whatsapp.replace(/[\s().-]/g, '')
